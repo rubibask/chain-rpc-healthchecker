@@ -1,0 +1,46 @@
+{
+  "endpoints": [
+    {
+      "name": "Ethereum — Public Node",
+      "chain": "ethereum",
+      "rpc": "https://ethereum.publicnode.com",
+      "expected_chain_id": 1
+    },
+    {
+      "name": "Ethereum — LlamaRPC",
+      "chain": "ethereum",
+      "rpc": "https://eth.llamarpc.com",
+      "expected_chain_id": 1
+    },
+    {
+      "name": "Base — Official",
+      "chain": "base",
+      "rpc": "https://mainnet.base.org",
+      "expected_chain_id": 8453
+    },
+    {
+      "name": "Arbitrum — Official",
+      "chain": "arbitrum",
+      "rpc": "https://arb1.arbitrum.io/rpc",
+      "expected_chain_id": 42161
+    },
+    {
+      "name": "Optimism — Official",
+      "chain": "optimism",
+      "rpc": "https://mainnet.optimism.io",
+      "expected_chain_id": 10
+    },
+    {
+      "name": "Polygon — Official",
+      "chain": "polygon",
+      "rpc": "https://polygon-rpc.com",
+      "expected_chain_id": 137
+    }
+  ],
+  "alerts": {
+    "webhook_url": "",
+    "alert_on_failure": true,
+    "alert_on_high_latency": true,
+    "latency_threshold_ms": 2000
+  }
+}
